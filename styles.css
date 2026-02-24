@@ -25,8 +25,8 @@
   --font-xsmall: 0.5rem;
   --font-small: 1rem;
   --font-medium: 1.25rem;
+  --font-large: 5rem;
   --font-large: 2rem;
-  --font-large: 3rem;
 
   /*Border Radius*/
   --border-redius-small: 5px;
@@ -38,9 +38,119 @@
   --padding-small: 10px;
   --padding-medium: 15px;
   --padding-large: 25px;
+  --padding-xlarge: 35px;
+  --padding-xxlarge: 40px;
 
   --margin-small: 10px;
   --margin-medium: 20px;
   --margin-large: 30px;
   --margin-large: 50px;
+
+  /* box-shadow */
+  --box-shadow-small: 5px 5px rgb(186, 180, 180);
+  --box-shadow-large: 10px 10px rgb(186, 180, 180);
+}
+
+html {
+  font-size: var(--font-small);
+}
+
+body {
+  background-color: var(--background-color);
+  font-family: var(--font-family);
+}
+
+a {
+  color: inherit;
+  font-size: inherit;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.navbar {
+  border: 2px solid #ff0000;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  padding: var(--padding-large) var(--padding-xxlarge);
+}
+
+.navbar-logo-contianer {
+  background: linear-gradient(
+    to left,
+    rgba(128, 128, 228, 0.674),
+    rgba(172, 209, 189, 0.509),
+    rgba(176, 149, 149, 0.509)
+  );
+  padding: 15px;
+  border-radius: 35% 0;
+  box-shadow: var(--box-shadow- --border-redius-small);
+}
+.navbar-logo {
+  border: 2px solid rgb(189, 184, 184);
+  font-size: 25px;
+  padding: 5px;
+  color: black;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-style: initial;
+  font-weight: 500;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--text-color);
+  font-size: var(--font-medium);
+}
+
+.navbar li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.navbar-link:active {
+  /* font-size: var(--font-small); */
+  transform: translateX(1px);
+  transition: transform 0.3s ease-in-out;
+  color: rgb(112, 106, 106);
+}
+
+/* .navbar-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--text-color);
+}
+.navbar-link:hover::after {
+  width: 100%;
+  visibility: visible;
+  transition: width 0.2s ease-in-out;
+} */
+
+.navbar-link:hover {
+  border-bottom: 2px solid #000000;
+  transition: border-bottom 0.2s ease;
 }
