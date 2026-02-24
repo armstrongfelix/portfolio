@@ -4,6 +4,8 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  scroll-behavior: smooth;
+  transition: scroll-behavior 0.3s ease;
 }
 
 :root {
@@ -211,6 +213,14 @@ button:active {
   line-height: 1.6;
 }
 
+@media (max-width: 768px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    gap: 5 0px;
+  }
+}
+
 .hero_content {
   display: flex;
   flex-direction: column;
@@ -265,11 +275,11 @@ button:active {
   width: 300px;
   height: 300px;
   border-radius: 50%;
-  background-color: #c7c7d15f;
+  /* background-color: #c7c7d15f; */
   display: flex;
   justify-content: center;
   align-items: center;
-  border: solid rgba(138, 138, 204, 0.694);
+  border: 4px solid rgba(223, 223, 235, 0.879);
 }
 
 .hero-photo {
@@ -277,4 +287,36 @@ button:active {
   height: 250px;
   border: none;
   border-radius: 50%;
+}
+
+.section {
+  margin-top: 30vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.section h2 {
+  font-size: var(--font-large);
+  line-height: 1.8;
+}
+
+.about-paragraphs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  line-height: 2;
+  font-size: var(--font-medium);
+  gap: 30px;
+  width: 75%;
+  padding-left: 48px;
+  border-left: 10px solid rgb(102, 102, 218);
+  border-radius: 10px;
+}
+
+.about-paragraph {
+  justify-content: start;
+  text-align: start;
 }
